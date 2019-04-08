@@ -1,4 +1,4 @@
-Welcome to the codewars wiki!
+# Welcome to the codewars wiki!
 
-Java code practice
-Python code practice
+## Java code practice
+## Python code practice
